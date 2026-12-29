@@ -119,9 +119,9 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
 .btn-primary {
   background: var(--gold);
   color: var(--navy-deep);
-  box-shadow: 0 12px 28px -10px rgba(198, 165, 103, 0.6);
+  box-shadow: 0 12px 28px -10px rgba(13, 33, 41, 0.35);
 }
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 34px -10px rgba(198, 165, 103, 0.75); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 34px -10px rgba(13, 33, 41, 0.45); }
 
 .btn-ghost-light {
   background: transparent;
