@@ -214,7 +214,9 @@ document.addEventListener('DOMContentLoaded', function () {
   var params = new URLSearchParams(window.location.search);
   var wantedTab = params.get('tab');
   if (wantedTab) {
-    var tabBtn = document.querySelector('.tab-btn[data-tab="' + wantedTab + '"]');
+    var tabBtn = Array.prototype.filter.call(tabBtns, function (b) {
+      return b.getAttribute('data-tab') === wantedTab;
+    })[0];
     if (tabBtn) tabBtn.click();
   }
   var motif = params.get('motif');
