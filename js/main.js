@@ -214,7 +214,9 @@ document.addEventListener('DOMContentLoaded', function () {
   var params = new URLSearchParams(window.location.search);
   var wantedTab = params.get('tab');
   if (wantedTab) {
-    var tabBtn = document.querySelector('.tab-btn[data-tab="' + wantedTab + '"]');
+    var tabBtn = Array.prototype.filter.call(tabBtns, function (b) {
+      return b.getAttribute('data-tab') === wantedTab;
+    })[0];
     if (tabBtn) tabBtn.click();
   }
   var motif = params.get('motif');
@@ -224,6 +226,7 @@ document.addEventListener('DOMContentLoaded', function () {
       implant: 'Bilan implantaire',
       esthetique: 'Esthétique du sourire',
       parodontologie: 'Parodontologie',
+      pedodontie: 'Pédodontie',
       urgence: 'Urgence dentaire'
     };
     var label = motifLabels[motif];
@@ -231,6 +234,8 @@ document.addEventListener('DOMContentLoaded', function () {
       Array.prototype.forEach.call(rdvSoin.options, function (opt) {
         if (opt.text === label) rdvSoin.value = opt.value;
       });
+      var siteModeBtn = document.querySelector('.rdv-mode-btn[data-rdvmode="site"]');
+      if (siteModeBtn) siteModeBtn.click();
     }
   }
 

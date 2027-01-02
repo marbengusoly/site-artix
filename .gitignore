@@ -1,0 +1,12 @@
+# Local tooling (Impeccable design skill) — not part of the published site
+.claude/agents/
+.claude/settings.local.json
+.claude/skills/
+.impeccable/
+PRODUCT.md
+
+# Working files not meant for the public repo
+assets/img/IMG_0166.jpeg
+assets/img/cabinet camille.png
+carte-distance-surface.pdf
+carte-distance-surface.png
